@@ -13,7 +13,7 @@ An interactive, visual Python learning platform built for learners starting from
 [![Supabase](https://img.shields.io/badge/Supabase-Auth_&_Postgres-3ECF8E?logo=supabase&logoColor=white)](https://supabase.com/)
 
 <!-- Replace with your deployed Vercel URL once live -->
-**[Live Demo on Vercel](https://your-pyvision-app.vercel.app)** · **[Curriculum Roadmap](#-curriculum-coverage)** · **[Setup Guide](#-getting-started-locally)**
+**[Live Demo on Vercel](https://pyvision-xi.vercel.app/)** · **[Curriculum Roadmap](#-curriculum-coverage)** · **[Setup Guide](#-getting-started-locally)**
 
 </div>
 
